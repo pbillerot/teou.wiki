@@ -1,6 +1,5 @@
 
-`
-private final int RESULT_PICK_CONTACT = 1 ;
+`private final int RESULT_PICK_CONTACT = 1 ;'
 
 // appel du carnet d'adresse pour récupérer le n° de téléphone du contact
 Intent contactPickerIntent = new Intent(Intent.ACTION_PICK,
