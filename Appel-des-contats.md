@@ -14,7 +14,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
    if (resultCode == RESULT_OK) {
        Cursor cursor = null;
        // Check for the request code, we might be usign multiple startActivityForReslut       switch (requestCode) {
-       case RESULT_PICK_FAVORI:
+       case RESULT_PICK_CONTACT:
            try {
                Uri uri = data.getData();
                cursor = getContentResolver().query(uri, null, null, null, null);
