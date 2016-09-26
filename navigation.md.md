@@ -1,2 +1,2 @@
 
-![](https://github.com/pbillerot/teou/blob/master/atelier/teou_menu-fr.png)
+![](https://github.com/pbillerot/teou/blob/master/atelier/teou_navigation.png)
