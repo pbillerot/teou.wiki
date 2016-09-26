@@ -1,2 +1,2 @@
-[Readme](../../readme.md)
-[Navigation](navigation.md)
+* [Readme](../../readme.md)
+* [Navigation](navigation.md)
