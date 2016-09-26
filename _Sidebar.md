@@ -1,2 +1,2 @@
-* [Readme](../../blob/master/readme.md)
+* [Readme](./blob/master/readme.md)
 * [Navigation](navigation.md)
